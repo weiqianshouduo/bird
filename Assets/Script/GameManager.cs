@@ -47,16 +47,22 @@ public class GameManager : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (scores == 10)
-        {
-            ui.showanswer();
-        } 
+        IS();
         if (Input.GetKeyDown(KeyCode.Escape))
         {
             Application.Quit();
         }
 
     }
+
+    private void IS()
+    {
+        if (scores == 100)
+        {
+            ui.showanswer();
+        }
+    }
+
     public void Pause()
     {
         Time.timeScale = 0f;

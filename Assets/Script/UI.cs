@@ -11,6 +11,7 @@ public class UI : MonoBehaviour
     public GameObject start;
     public GameObject tip;
     public GameObject m;
+    public Text flag;
     void Start()
     {
 
@@ -35,10 +36,13 @@ public class UI : MonoBehaviour
     }
     public void showanswer()
     {
+        flag.text = "_reverse_unity}";
         tip.SetActive(true);
     }
-    public void showm(){
+    public void showm()
+    {
         m.SetActive(true);
+
     }
     public void hidButton()
     {
